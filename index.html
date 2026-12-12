@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CBT SMK MINTHUL - Computer Based Test SMKS Minhajut Thulab Muncar">
+  <title>CBT SMK MINTHUL</title><link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="landing">
+  <main class="landing-wrap">
+    <header class="brand brand-center">
+      <img src="./assets/logo-sekolah.png" alt="Logo SMKS Minhajut Thulab" class="brand-logo" onerror="this.style.display='none'">
+      <div><div class="eyebrow">SMKS MINHAJUT THULAB MUNCAR</div><h1>CBT <span>SMK MINTHUL</span></h1><p>Computer Based Test • Platform Ujian Sekolah</p></div>
+    </header>
+    <section class="welcome panel">
+      <div class="welcome-copy"><span class="pill">UJIAN DIGITAL</span><h2>Selamat Datang</h2><p>Silakan pilih portal sesuai akun Anda untuk melanjutkan.</p></div>
+      <div class="portal-grid">
+        <a class="portal-card admin-card" href="./login-admin.html"><span class="portal-icon">▦</span><h3>Portal Admin</h3><p>Kelola siswa, bank soal, jadwal, dan hasil ujian.</p><span class="portal-link">Masuk sebagai Admin <b>→</b></span></a>
+        <a class="portal-card student-card" href="./login-siswa.html"><span class="portal-icon">✦</span><h3>Portal Siswa</h3><p>Ikuti ujian, kerjakan soal, dan lihat informasi ujian.</p><span class="portal-link">Masuk sebagai Siswa <b>→</b></span></a>
+      </div>
+    </section>
+    <footer>© <span id="year"></span> SMKS Minhajut Thulab Muncar • CBT SMK MINTHUL <small>Starter frontend v1.0</small></footer>
+  </main><script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
